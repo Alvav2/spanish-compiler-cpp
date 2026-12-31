@@ -143,6 +143,7 @@ std::vector<Token> AnalizadorLexico::analizar(const std::string& texto) const {
                 }
                 break;
 
+            case Estado::OPERADOR:
             case Estado::DELIMITADOR:
                 estado = Estado::INICIO;
                 break;
