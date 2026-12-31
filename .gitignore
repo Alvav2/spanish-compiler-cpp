@@ -1,0 +1,9 @@
+build/
+*.exe
+*.o
+*.obj
+*.out
+salida.txt
+resultado.txt
+.DS_Store
+Thumbs.db

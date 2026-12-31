@@ -1,0 +1,15 @@
+inicio
+    entero a = 10;
+    entero b = 5;
+    entero suma = 0;
+    decimal promedio = 0.0;
+    cadena saludo = "Hola desde el compilador en C++17";
+
+    suma = (a + b) * 2;
+    promedio = (a + b) / 2;
+
+    ver saludo;
+    ver "Resultado suma: " suma;
+    ver "Promedio: " promedio;
+    ver "Notacion posfija: " evalPos "(3+4)*2";
+fin

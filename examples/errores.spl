@@ -1,0 +1,5 @@
+inicio
+    entero x = 5;
+    x = "texto_invalido";
+    ver y;
+fin
